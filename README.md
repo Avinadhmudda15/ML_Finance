@@ -20,6 +20,6 @@ This repository contains my completed weekly practical notebooks and my Lab Logb
 
 \* Not uploaded because of the file size. These are the datasets given in the module.
 
-**Lab Logbook:** LABlogbook.docx
+**Lab Logbook:** LabLogbook.docx
 
 **Tools:** Python, NumPy, Pandas, Matplotlib, Seaborn, Plotly, scikit-learn, TensorFlow/Keras, KerasTuner
